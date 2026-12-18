@@ -1,46 +1,33 @@
-# 💫 Hi 👋, I'm Nupur Patil
-**Aspiring Cloud & DevOps Engineer | AWS | Linux | Git | Docker |**
+# Hi, I'm Nupur Patil
 
-Email Me 👉 ✉️ **nupurpatil1901.com** 😊😊
+**Aspiring Cloud & DevOps Engineer | AWS | CI/CD | Docker | Kubernetes**
 
- ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+MBA (IT) student specialising in Cloud Computing, with a B.Tech in Computer Engineering and 6 months of IT experience. I build hands-on cloud and DevOps projects and I am seeking an entry-level Cloud Computing, DevOps or Cloud Infrastructure role.
 
-- 🎓 **Currently pursuing MBA in IT (Cloud Computing )
--  🎓 **B.Tech Graduate in Computer Science & Engineering.
-- 🌱 **Passionate about Cloud Technologies, & DevOps. 
-- 👯 **Working on: Cloud-based projects. 
-- 🤔 **Interested in: AWS infrastructure, Linux & DevOps. 
-- 💬 **Ask me about: AWS Services, Linux, & DevOps  
-- 📫 **How to reach me:**nupurpatil1901@gmail.com
-- 😄 **Pronouns: Nupur Patil
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+- Location: Pune, India
+- Email: nupurpatil1901@gmail.com
+- LinkedIn: https://www.linkedin.com/in/nupur-patil-731a07300
 
+## Featured Projects
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/nupur-patil-731a07300) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nupurpatil1901@gmail.com) 
+### [ShopEase — AWS Cloud Infrastructure](https://github.com/Nupur1901/shopease-aws-cloud-infrastructure)
+Secure and scalable AWS infrastructure for a sample e-commerce application, integrating 11 AWS services/features: VPC, IAM, EC2, S3, Application Load Balancer, Auto Scaling, RDS, EFS, EBS, CloudWatch and SNS.
 
-# 💻 Tech Stack:
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Nupur1901&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Nupur1901&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Nupur1901&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+### [Wireless Billing System — CI/CD & Containerised Deployment](https://github.com/Nupur1901/wireless-billing-cicd-deployment)
+CI/CD and containerised deployment using 6 DevOps tools (Git, Maven, Jenkins, Docker, Docker Compose, Ansible) across 7 AWS services, with MySQL on Amazon RDS.
 
-<!-- Snake Game Repo View -->
+### [Student Registration Web Application — Deployment on AWS](https://github.com/Nupur1901/student-registration-aws-deployment)
+End-to-end deployment of a web application on Amazon EC2 connected to a managed Amazon RDS MySQL database, with security group configuration.
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+## Tech Stack
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Nupur1901&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- **Cloud:** AWS (EC2, S3, VPC, IAM, RDS, EBS, EFS, CloudWatch), Azure
+- **DevOps & CI/CD:** Jenkins, Maven, SonarQube, Docker, Docker Compose, Kubernetes, Terraform, Ansible
+- **Monitoring:** Datadog, AWS CloudWatch
+- **Programming & OS:** Python, Bash/Shell scripting, Linux, Windows
+- **Version Control & Databases:** Git, GitHub, MySQL, SQL Server
 
+## Education
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Nupur1901&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=Nupur1901&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **MBA in IT (Cloud Computing)** — Institute of Management Research & Technology, Nashik (pursuing, 2026–2027)
+- **B.Tech, Computer Engineering** — MIT ADT University, Pune (2022–2026)
